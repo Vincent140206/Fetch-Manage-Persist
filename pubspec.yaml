@@ -1,0 +1,51 @@
+name: studyjam3
+description: "GDG on Campus - Study Jam Flutter: Data Architecture"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  dio: ^5.4.3+1
+
+  # State Management
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Data Model (code generation)
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Env / Config
+  flutter_dotenv: ^5.1.0
+
+  # Connectivity
+  connectivity_plus: ^6.0.3
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Code generation
+  build_runner: ^2.4.9
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
